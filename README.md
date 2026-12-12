@@ -1,7 +1,5 @@
 # Projeto demonstrativo independente — Java 25 | Cresol
 
-**Atenção:** ESTE ZIP FOI CRIADO PARA APOIAR AS GRAVAÇÕES. **Não é** uma cópia, substituto validado, nem fork do repositório `cursor-insert-batch-exemplo` cedido pela Cresol. Compare-o com o repositório oficial antes de gravar.
-
 ## Requisitos
 - JDK 25; VS Code com Extension Pack for Java; Maven 3.9+; Docker Compose opcional; VisualVM/JConsole.
 - PostgreSQL local em porta 5432; dados de demonstração fictícios.
