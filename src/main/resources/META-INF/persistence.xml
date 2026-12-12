@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence xmlns="https://jakarta.ee/xml/ns/persistence" version="3.2">
+ <persistence-unit name="cresol-demo" transaction-type="RESOURCE_LOCAL">
+  <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
+  <class>br.com.exemplo.cresol.Operacao</class>
+  <properties>
+   <property name="hibernate.dialect" value="org.hibernate.dialect.PostgreSQLDialect"/>
+   <property name="hibernate.hbm2ddl.auto" value="validate"/>
+   <property name="hibernate.show_sql" value="false"/>
+   <property name="hibernate.jdbc.fetch_size" value="500"/>
+  </properties>
+ </persistence-unit>
+</persistence>

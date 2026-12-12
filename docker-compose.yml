@@ -1,0 +1,11 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: cresol_demo
+      POSTGRES_USER: demo
+      POSTGRES_PASSWORD: demo_local
+    ports:
+      - '5432:5432'
+    volumes:
+      - ./sql/01-base.sql:/docker-entrypoint-initdb.d/01-base.sql:ro
